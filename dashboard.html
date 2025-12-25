@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Farm IoT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+checkLogin();
+</script>
+
+<div class="sidebar">
+    <h3>🐔 Farm IoT</h3>
+
+    <p id="role"></p>
+
+    <button onclick="goChangePassword()">🔑 Đổi mật khẩu</button>
+    <button onclick="logout()">🚪 Đăng xuất</button>
+</div>
+
+<div class="content">
+    <h1>Dashboard</h1>
+
+    <div class="card">🌡️ Nhiệt độ: 28°C</div>
+    <div class="card">💧 Độ ẩm: 65%</div>
+    <div class="card">🌀 Quạt: ON</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
